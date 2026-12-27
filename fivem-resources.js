@@ -50,6 +50,12 @@
       "label": "Editable Vinewood",
       "servers": 0,
       "players": 0
+    },
+    {
+      "name": "bdev_hsp_milo",
+      "label": "LSMC",
+      "servers": 0,
+      "players": 0
     }
   ]
 };
