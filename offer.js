@@ -2,13 +2,13 @@
 (window.pmData = window.pmData || {})[document.currentScript ? document.currentScript.src : ""] = {
   "bar": {
     "enabled": true,
-    "text": "Get <strong>10% OFF</strong> your order with code",
+    "text": "SUBSCRIPTIONS WONT GET NEW hOSPITAL MLO -\nGet <strong>10% OFF</strong> for all Produtcs",
     "code": "WELCOME10",
-    "canClose": true,
+    "canClose": false,
     "showAgainMinutes": 5
   },
   "popup": {
-    "enabled": true,
+    "enabled": false,
     "title": "Limited offer",
     "text": ""
   }
