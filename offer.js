@@ -2,7 +2,7 @@
 (window.pmData = window.pmData || {})[document.currentScript ? document.currentScript.src : ""] = {
   "bar": {
     "enabled": true,
-    "text": "SUBSCRIPTIONS WONT GET NEW hOSPITAL MLO -Get <strong>10% OFF</strong> for all Produtcs",
+    "text": "SUBSCRIPTIONS WONT GET NEW HOSPITAL MLO -Get <strong>10% OFF</strong> for all Produtcs",
     "code": "WELCOME10",
     "canClose": false,
     "showAgainMinutes": 5
