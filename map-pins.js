@@ -108,6 +108,12 @@
       "name": "New Pharmacy mlo V2",
       "x": -716,
       "y": -370.1
+    },
+    {
+      "product": "7903038",
+      "name": "Location",
+      "x": 326.9,
+      "y": -1424.2
     }
   ],
   "hidden": [
